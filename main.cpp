@@ -9,6 +9,6 @@ int main() {
     int b = n / 10 % 10;
     int c = n % 10;
 
-    std::cout << a + b + c << std::endl;
+    std::cout << a * b * c << std::endl;
     return 0;
 }
